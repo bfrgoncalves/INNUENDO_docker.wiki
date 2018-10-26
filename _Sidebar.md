@@ -7,13 +7,15 @@
 
 1. [Checks](1.-Checks)
  * 1.1 Checks
- * 1.1 Checks
-* 1.1 Checks
-* 1.1 Checks
-* 1.1 Checks
-* 1.1 Checks
-* 1.1 Checks
- * 1.2 Quotas
+ * 1.2 Check controller
+ * 1.3 Check phyloviz
+ * 1.4 Check general db
+ * 1.5 Check mlst db
+ * 1.6 Check ldap
+ * 1.7 Check allegrograph
+ * 1.8 Check platform state
+ * 1.9 Check user auth
+ * 1.10 Quotas
 
 2. [Messages](2.-Messages)
  * 2.1. Messages
